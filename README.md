@@ -26,7 +26,7 @@ L'application repose sur 4 fichiers principaux :
 3. `main.swift` : Configure le serveur Hummingbird et définit les routes (7 routes implémentées).
 4. `Views.swift` : Génère l'interface HTML dynamique avec un style personnalisé.
 
-## 🛣️ Routes Exposées
+##  Routes Exposées
 
 | Méthode | Route | Description |
 | :--- | :--- | :--- |
